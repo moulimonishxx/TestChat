@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+</head>
+<body>
+    <script type="text/javascript">
+    (function(w, d, x, id){
+        s=d.createElement('script');
+        s.src='https://zeb-connect-training.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+        s.async=1;
+        s.id=id;
+        d.getElementsByTagName('head')[0].appendChild(s);
+        w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+    })(window, document, 'amazon_connect', '7f355795-fc00-457f-a3de-701d8d195c26');
+    amazon_connect('styles', { iconType: 'CHAT_VOICE', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'}, headerConfig: { headerMessage: 'How can we help?', headerColorHex: '#123456'}, logoConfig: { sourceUrl: ''} });
+    amazon_connect('snippetId', 'QVFJREFIaXdlaTllQXR1SnQyK1JZc1Z3dWE3clBZQjQvWm15emlVb25scEltc3BJNmdIVnkxUHl4YUxMMDRlS1pVTlFOTEhlQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNVm53MXVaMThyL1dQNVQwcEFnRVFnQ3M0L0lVeUNGUE5ZeEVYdFpSTXlIZzhrVkV5R0owc0c2c0JDTFZPeHphN1gydHNvREFaVnJDS3RWK1k6Okk4cTR2WVQrd2RoQy9hc0NVejhFdWJ4OFlYQ3ZCMjY4MHpZeVJuR0pOOGFVNG5zcFBibkNjR1Nqbld5a0J4aVVzV0ZmRWp3bjFPSy9ZTnJqVnJ6THNBcEkwVTZaTmxxTUExRmpaODZDRjU0V0szRGM0L3FUY252QXJ3RGp1SnFOQW0xR0dIYmtaSjk2OGRYaUVsYnBTQ1hTK1hBQVdxOD0=');
+    amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+    amazon_connect('viewConfig', '{\"arn\":\"arn:aws:connect:us-east-1:451433485314:instance/dc5687b5-47ed-4767-a4ba-e995322125e3/view/0996e0b5-a570-44b7-aa86-f49d26f50174:$LATEST\",\"id\":\"0996e0b5-a570-44b7-aa86-f49d26f50174\",\"content\":{\"actions\":[\"ActionSelected\"],\"inputSchema\":{\"type\":\"object\",\"properties\":{},\"required\":[],\"$defs\":{\"ViewCondition\":{\"$id\":\"/view/condition\",\"type\":\"object\",\"patternProperties\":{\"^(MoreThan|LessThan|NotEqual|Equal|Include)$\":{\"type\":\"object\",\"properties\":{\"ElementByKey\":{\"type\":\"string\"},\"ElementByValue\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"string\"}]}},\"additionalProperties\":false},\"^(AndConditions|OrConditions)$\":{\"type\":\"array\",\"items\":{\"$ref\":\"/view/condition\"}}},\"additionalProperties\":false}}},\"template\":{\"Head\":{\"Configuration\":{\"Layout\":{\"Columns\":[12]}},\"Integrations\":[],\"Title\":\"Mouli\'s View 1\"},\"Body\":[{\"_id\":\"Form_1762608067842\",\"Type\":\"Form\",\"Props\":{\"HideBorder\":false},\"Content\":[{\"_id\":\"FirstName_1762608067842\",\"Type\":\"FormInput\",\"Props\":{\"Label\":\"First name\",\"Name\":\"first-name\",\"InputType\":\"text\"},\"Content\":[]},{\"_id\":\"LastName_1762608067842\",\"Type\":\"FormInput\",\"Props\":{\"Label\":\"Last name\",\"Name\":\"last-name\",\"InputType\":\"text\"},\"Content\":[]},{\"_id\":\"Message_1762608067842\",\"Type\":\"TextArea\",\"Props\":{\"Label\":\"Message\",\"Name\":\"message\"},\"Content\":[]},{\"_id\":\"ConnectAction_1762608086183\",\"Type\":\"ConnectAction\",\"Props\":{\"ConnectActionType\":\"StartChatContact\",\"Label\":\"Submit\",\"StartTaskContactProps\":{\"ContactFlowId\":\"\",\"TaskFields\":{\"Name\":\"\",\"References\":{}},\"Attributes\":[{\"Key\":\"\",\"Value\":\"\"}]},\"StartEmailContactProps\":{\"DestinationEmailAddress\":\"\",\"ContactFlowId\":\"\",\"EmailFields\":{\"CustomerDisplayName\":\"\",\"CustomerEmailAddress\":\"\",\"Subject\":\"\",\"Body\":\"\"},\"Attributes\":[{\"Key\":\"\",\"Value\":\"\"}]},\"StartChatContactProps\":{\"ContactFlowId\":\"arn:aws:connect:us-east-1:451433485314:instance/dc5687b5-47ed-4767-a4ba-e995322125e3/contact-flow/2b70e8f1-a4d0-4c81-b1d5-a4d1ecaf8509\",\"ChatFields\":{\"CustomerDisplayName\":\"\",\"InitialMessage\":\"\"},\"Attributes\":[{\"Key\":\"FirstName\",\"Value\":{\"_linkedFormOutputName\":\"first-name\"}},{\"Key\":\"LastName\",\"Value\":{\"_linkedFormOutputName\":\"last-name\"}},{\"Key\":\"Message\",\"Value\":{\"_linkedFormOutputName\":\"message\"}}]}},\"Content\":[\"Connect Action Button\"]}]}]}},\"name\":\"Mouli\'s View 1\",\"status\":\"PUBLISHED\",\"type\":\"CUSTOMER_MANAGED\",\"viewContentSha256\":\"a07505a38464aeb99d9431c0dcf7ff27fa86cc4762daee1f76635de06a26ab4a\"}');
+</script>
+</body>
+</html>
